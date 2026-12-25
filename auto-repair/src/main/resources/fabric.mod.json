@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "autorepair",
+  "version": "1.0.0",
+  "name": "Auto Repair",
+  "environment": "client",
+  "entrypoints": { "client": ["pl.autorepair.AutoRepair"] },
+  "depends": { "minecraft": "1.21.4", "fabricloader": ">=0.16.0", "fabric-api": "*" }
+}
